@@ -1,5 +1,8 @@
 # ⚡ SOLPULSE — Solana Long-Tail Liquidity & LP Risk Terminal
 
+- **Live App (HTTPS)**: https://91xingod.github.io/solpulse-terminal/
+- **1080p Demo Video**: https://github.com/91xingod/solpulse-terminal/releases/tag/v1.0.0
+
 Built for **Long Tail: A Solana Hackathon** (CoinGecko API × Superteam) — **Track 3: Trading & Financial Markets**.
 
 **SOLPULSE** is a real-time institutional trading desk and liquidity provider (LP) risk workbench for Solana's long-tail DEX ecosystem. Powered by **CoinGecko API** and **Solana Mainnet RPC**, it helps traders, LPs, and treasuries discover live pools, audit microstructure risk, backtest concentrated liquidity (CLMM) ranges on real historical OHLCV data, and size orders safely against pool depth.
